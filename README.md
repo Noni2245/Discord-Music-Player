@@ -80,7 +80,8 @@ Start the bot with:
 
 ## License
 
-MIT License — feel free to modify and use for personal or LAN party purposes.
+MIT License — feel free to modify and use for personal purposes.
+Absolutely no help with anything at all, I don't want to think about code.. ever.
 
 ---
 
